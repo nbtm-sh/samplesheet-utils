@@ -36,7 +36,7 @@ def create_samplesheet():
     parser.add_argument('-o', '--output-file', help='Samplesheet filename', dest='output_file', default='samplesheet.csv')
     parser.add_argument('-x', '--output-extension', help='Extension for string input', default='fasta', dest='output_extension')
     parser.add_argument('-e', '--extension', help='Extension of the files contained in the directory', default='fasta', dest='extension')
-    parser.add_argument('-q', '--sequence-header', help='Column name for sequence', default='sequence', dest='seq_header')
+    parser.add_argument('-q', '--sequence-header', help='Column name for sequence', default='id', dest='seq_header')
     parser.add_argument('-f', '--fasta-header', help='Column name for fasta path', default='fasta', dest='fasta_header')
     parser.add_argument('-j', '--json', help='Output json format instead of csv', action='store_true', dest='json')
     parser.add_argument('-y', '--yaml', help='Output yaml format instead of csv', action='store_true', dest='yaml')
