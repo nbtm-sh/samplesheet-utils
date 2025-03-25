@@ -10,7 +10,7 @@ pip3 install samplesheetutils
 ```
 ### git
 ```bash
-git clone https://github.com/Australian-Structural-Biology-Computing/create-samplesheet
+git clone https://github.com/nbtm-sh/create-samplesheet
 cd create-samplesheet
 pip3 install .
 ```
