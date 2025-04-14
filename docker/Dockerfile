@@ -10,4 +10,4 @@ RUN apt-get update && \
 	build-essential \
 	procps
 
-RUN pip install samplesheetutils==1.1.1
+RUN pip install samplesheetutils==1.1.2
