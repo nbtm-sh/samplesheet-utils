@@ -36,6 +36,7 @@ create-samplesheet [ARGS]
 - `-j --json`: Ouptut JSON formatted samplesheet
 - `-y --yaml`: Output YAML formatted samplesheet
 - `-m --msa-dir`: Directory to search for corresponding MSA files in (Only accessible in yaml output)
+- `--yaml-rfaa`: Output YAML formatted sequence files with a samplesheet.csv file
 
 #### `--msa-dir`
 When using the YAML output mode (`-y`, `--yaml`), you can provide a path to a directory containg sample's pre-computed multiple sequence alignment files (`.a3m` files). In order for these files to automatically be associated with it's corresponding sample, the filenames must follow the following format:

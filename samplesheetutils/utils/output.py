@@ -27,6 +27,22 @@ def create_yaml_boltz(data, fp):
 
     yaml.dump(output_data, fp, default_flow_style=False)
 
+def create_yaml_rfaa(data, fp):
+    # Used for RFAA
+    output_data = {
+        "version": 1,
+        "sequences": []
+    }
+
+    output_data["sequences"].append({
+        "protein": {
+            "id": data.name[:min(4,len(data.name))],
+            "sequence": data.data
+        }
+    })
+
+    yaml.dump(output_data, fp, default_flow_style=False)
+
 def create_json(data, fp):
     dict_data = {"entities": []}
 
