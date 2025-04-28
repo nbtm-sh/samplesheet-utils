@@ -27,7 +27,7 @@ def create_yaml_boltz(data, fp):
 
     yaml.dump(output_data, fp, default_flow_style=False)
 
-def create_yaml_sample(data, fp):
+def create_yaml_rfaa(data, fp):
     # Used for RFAA
     output_data = {
         "version": 1,

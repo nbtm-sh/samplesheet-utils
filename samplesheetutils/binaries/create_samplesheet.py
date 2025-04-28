@@ -206,7 +206,7 @@ def create_samplesheet():
         # Create the fasta file
         sample_data = Sample(aa_sample_name, aa_path, args.aa_string)
         with open(aa_sample_file_name, "w") as s_fp:
-            create_yaml_sample(sample_data, s_fp)
+            create_sample_rfaa(sample_data, s_fp)
 
         samplesheet_path = args.output_file
 
@@ -232,7 +232,7 @@ def create_samplesheet():
 
         for sample in sample_data:
             with open(sample.path, "w") as s_fp:
-                create_yaml_sample(sample, s_fp)
+                create_sample_rfaa(sample, s_fp)
         
         with open(args.output_file, "w") as ss_fp:
             create_csv(sample_data, args.seq_header, args.fasta_header, ss_fp)
