@@ -232,7 +232,7 @@ def create_samplesheet():
 
         for sample in sample_data:
             with open(sample.path, "w") as s_fp:
-                create_sample_rfaa(sample, s_fp)
+                create_yaml_rfaa(sample, s_fp)
         
         with open(args.output_file, "w") as ss_fp:
             create_csv(sample_data, args.seq_header, args.fasta_header, ss_fp)
