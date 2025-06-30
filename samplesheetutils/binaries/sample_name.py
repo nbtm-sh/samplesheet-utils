@@ -15,7 +15,7 @@ def sample_name():
     parser = argparse.ArgumentParser(
         prog="Read sample name(s) from FASTA",
         description="Utility to read the sample name(s) from a FASTA file and print them to stdout",
-        epilog="Written by Nathan Glades <n.glades@unsw.edu.au>"
+        epilog="Written by N.G @ unsw.edu.au"
     )
     
     parser.add_argument('-i', '--index', help='Index of the sample you wish to output.\nIf unset, all sample names will be output. Acceptable inputs are an integer, -1 for the last sample, or a range (a:b)', default=None, dest='index')

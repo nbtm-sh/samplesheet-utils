@@ -26,7 +26,7 @@ def create_samplesheet():
     parser = argparse.ArgumentParser(
         prog="Create Samplesheet",
         description="Utility to create a samplesheet from directory, or AA string",
-        epilog="Written by Nathan Glades <n.glades@unsw.edu.au>")
+        epilog="Written by N.G @ unsw.edu.au")
 
     parser.add_argument('-a', '--aa-string', help='Single amino acid string', dest='aa_string')
     parser.add_argument('-m', '--msa-dir', help='Directory containing corresponding MSA files for samples', dest='msa_dir')
