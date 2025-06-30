@@ -19,14 +19,14 @@ logger = logging.getLogger(__name__)
 logging.basicConfig()
 
 def version():
-    print("")
+    print("samplesheet-utils 1.2.2")
 
 #if __name__ == "__main__":
 def create_samplesheet():
     parser = argparse.ArgumentParser(
         prog="Create Samplesheet",
         description="Utility to create a samplesheet from directory, or AA string",
-        epilog="Written by N.G @ unsw.edu.au")
+        epilog="Written by nbtm-sh @ unsw.edu.au")
 
     parser.add_argument('-a', '--aa-string', help='Single amino acid string', dest='aa_string')
     parser.add_argument('-m', '--msa-dir', help='Directory containing corresponding MSA files for samples', dest='msa_dir')
