@@ -19,7 +19,7 @@ logger = logging.getLogger(__name__)
 logging.basicConfig()
 
 def version():
-    print("samplesheet-utils 1.2.2")
+    print("samplesheet-utils 1.3")
 
 #if __name__ == "__main__":
 def create_samplesheet():

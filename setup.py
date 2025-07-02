@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="samplesheetutils",
-    version="1.2.2",
+    version="1.3",
     author="nbtm-sh",
     author_email="n.glades@unsw.edu.au",
     packages=find_packages(),
