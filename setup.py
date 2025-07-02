@@ -3,7 +3,7 @@ from setuptools import setup, find_packages
 setup(
     name="samplesheetutils",
     version="1.2.2",
-    author="Nathan Glades",
+    author="nbtm-sh",
     author_email="n.glades@unsw.edu.au",
     packages=find_packages(),
     description="Collection of utilities for creating and transforming samplesheets and samples",
@@ -12,7 +12,8 @@ setup(
     entry_points={
         'console_scripts': [
             'create-samplesheet=samplesheetutils.binaries.create_samplesheet:create_samplesheet',
-            'sample-name=samplesheetutils.binaries.sample_name:sample_name'
+            'sample-name=samplesheetutils.binaries.sample_name:sample_name',
+            'truncate-msa=samplesheetutils.binaries.truncate_msa:truncate_msa'
         ]
     }
 )
