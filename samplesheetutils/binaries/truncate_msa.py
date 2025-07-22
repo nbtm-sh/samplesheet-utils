@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 logging.basicConfig()
 
 def version():
-    print("samplesheet-utils 1.3.1")
+    print("samplesheet-utils 1.3.2")
 
 #if __name__ == "__main__":
 def truncate_msa():
